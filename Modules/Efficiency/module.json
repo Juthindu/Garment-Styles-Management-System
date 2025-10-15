@@ -1,0 +1,13 @@
+{
+    "name": "Efficiency",
+    "alias": "efficiency",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Efficiency\\Providers\\EfficiencyServiceProvider"
+    ],
+    "aliases": {},
+    "files": [],
+    "requires": []
+}

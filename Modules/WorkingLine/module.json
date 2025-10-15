@@ -1,0 +1,13 @@
+{
+    "name": "WorkingLine",
+    "alias": "workingline",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\WorkingLine\\Providers\\WorkingLineServiceProvider"
+    ],
+    "aliases": {},
+    "files": [],
+    "requires": []
+}

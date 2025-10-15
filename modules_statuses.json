@@ -1,0 +1,16 @@
+{
+    "AdminDashboard": true,
+    "Order": true,
+    "Style": true,
+    "Staff": true,
+    "Progress": true,
+    "Employee": true,
+    "Line": true,
+    "Working": true,
+    "WorkingLine": true,
+    "DailyWorkers": true,
+    "Efficiency": true,
+    "Packing": true,
+    "Cutting": true,
+    "Report": true
+}

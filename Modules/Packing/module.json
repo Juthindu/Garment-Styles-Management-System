@@ -1,0 +1,13 @@
+{
+    "name": "Packing",
+    "alias": "packing",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Packing\\Providers\\PackingServiceProvider"
+    ],
+    "aliases": {},
+    "files": [],
+    "requires": []
+}

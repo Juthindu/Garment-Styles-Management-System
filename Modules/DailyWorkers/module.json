@@ -1,0 +1,13 @@
+{
+    "name": "DailyWorkers",
+    "alias": "dailyworkers",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\DailyWorkers\\Providers\\DailyWorkersServiceProvider"
+    ],
+    "aliases": {},
+    "files": [],
+    "requires": []
+}

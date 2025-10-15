@@ -1,0 +1,13 @@
+{
+    "name": "Cutting",
+    "alias": "cutting",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Cutting\\Providers\\CuttingServiceProvider"
+    ],
+    "aliases": {},
+    "files": [],
+    "requires": []
+}

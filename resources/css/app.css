@@ -1,0 +1,35 @@
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities; */
+@import url('https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700&display=fallback');
+@import 'admin-lte/plugins/fontawesome-free/css/all.min.css';
+@import 'admin-lte/plugins/tempusdominus-bootstrap-4/css/tempusdominus-bootstrap-4.min.css';
+@import 'admin-lte/plugins/icheck-bootstrap/icheck-bootstrap.min.css';
+@import 'admin-lte/plugins/jqvmap/jqvmap.min.css';
+@import 'admin-lte/dist/css/adminlte.min.css';
+@import 'admin-lte/plugins/overlayScrollbars/css/OverlayScrollbars.min.css';
+@import 'admin-lte/plugins/daterangepicker/daterangepicker.css';
+@import 'admin-lte/plugins/summernote/summernote-bs4.min.css';
+
+
+.search-result{
+    background-color: white !important;
+    border: 1px solid rgb(235 235 235) !important;
+    padding: 5px !important;
+    border-radius: 5px;
+    position: absolute;
+    width: 98.5%;
+    z-index: 3;
+}
+.search-result ol li{
+    cursor: pointer !important;
+    padding: 8px;
+    transition: all 0.5s;
+}
+.search-result ol li:hover{
+    background-color: #dddfe6c2;
+}
+.product-list, .shop-list{
+    max-height: 300px; 
+    overflow-y: auto; 
+}
